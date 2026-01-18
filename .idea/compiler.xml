@@ -8,12 +8,13 @@
         <outputRelativeToContentRoot value="true" />
         <module name="springmvc02_mycode" />
         <module name="springmvc_08_ssm" />
-        <module name="Springmvc02_mycode01" />
+        <module name="Springmvc02_mycode02" />
       </profile>
     </annotationProcessing>
     <bytecodeTargetLevel>
       <module name="mycode" target="1.5" />
       <module name="springmvc02_mycode" target="1.8" />
+      <module name="Springmvc02_mycode01" target="1.8" />
       <module name="springmvc_01_quickstart" target="1.8" />
     </bytecodeTargetLevel>
   </component>

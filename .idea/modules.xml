@@ -3,7 +3,8 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/.idea/SSM_study.iml" filepath="$PROJECT_DIR$/.idea/SSM_study.iml" />
-      <module fileurl="file://$PROJECT_DIR$/02_springmvc_2/Springmvc02_mycode/Springmvc02_mycode01.iml" filepath="$PROJECT_DIR$/02_springmvc_2/Springmvc02_mycode/Springmvc02_mycode01.iml" />
+      <module fileurl="file://$PROJECT_DIR$/02_springmvc_2/MyTestCode/Springmvc02_mycode02/Springmvc02_mycode02.iml" filepath="$PROJECT_DIR$/02_springmvc_2/MyTestCode/Springmvc02_mycode02/Springmvc02_mycode02.iml" />
+      <module fileurl="file://$PROJECT_DIR$/02_springmvc_2/springmvc_08_ssm/springmvc_08_ssm.iml" filepath="$PROJECT_DIR$/02_springmvc_2/springmvc_08_ssm/springmvc_08_ssm.iml" />
     </modules>
   </component>
 </project>
