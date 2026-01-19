@@ -25,8 +25,6 @@ public class ServletContainerInitConfig extends AbstractAnnotationConfigDispatch
         return new Class[0];
     }
 
-
-
     @Override
     protected Class<?>[] getServletConfigClasses() {
         return new Class[]{SpringMvcConfig.class};
